@@ -19,7 +19,7 @@ formats:
 
 ----
 
-##  Intended user experience of an IA Universal Library channel
+## Important info
 
   * High level architecture
   * Structure (flat)
@@ -29,12 +29,6 @@ formats:
   * Metadata (author, description, title, license, keywords...)
   * File format(s)
 
-
-----
-
-Node:
-* call and page through a query
-* persist so it doesn't have to be run each time
 
 ---
 
@@ -64,6 +58,12 @@ Already specify YAML file which maps to offline directory structure: 1 dir per i
 
 e.g. (collection, detail level, quantity) => directory structure with metadata and files
 
+----
+
+Node:
+* call and page through a query
+* persist so it doesn't have to be run each time
+
 
 ---
 
@@ -73,6 +73,11 @@ where does the IA API live?
 * intermediary offline API living on IA servers
 * intermediary offline API living on sushi chef server
 
+----
+
+Idea: lazy-load files as-needed
+
+
 
 ----
 
@@ -80,8 +85,3 @@ where does the IA API live?
 
 * [DEVON] stub out what's needed by sushi chef data structures
 * [MITRA] look at what options above are most appropriate to generate/retrieve those structures
-
-----
-
-Idea: lazy-load files as-needed
-
