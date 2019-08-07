@@ -19,7 +19,8 @@ formats:
 
 ----
 
-* Intended user experience of an IA Universal Library channel
+##  Intended user experience of an IA Universal Library channel
+
   * High level architecture
   * Structure (flat)
   * Number of items (70k)
@@ -27,8 +28,6 @@ formats:
   * Studio vs Kolibri
   * Metadata (author, description, title, license, keywords...)
   * File format(s)
-* Technical architecture
-* Next steps
 
 
 ----
@@ -38,6 +37,8 @@ Node:
 * persist so it doesn't have to be run each time
 
 ---
+
+## Technical architecture
 
 Option 1:
 
@@ -75,7 +76,7 @@ where does the IA API live?
 
 ----
 
-next steps
+## next steps
 
 * [DEVON] stub out what's needed by sushi chef data structures
 * [MITRA] look at what options above are most appropriate to generate/retrieve those structures
