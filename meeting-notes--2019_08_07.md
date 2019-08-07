@@ -12,7 +12,7 @@ formats:
 
 1. start as PDF (bitmaps) - TBD, how large?
 2. switched to JPGs for flipping pages online
-  * available at varying scales
+    * available at varying scales
 3. OCR'd text converted to e.g. epub, fallible. quality will vary from book to book
 
 
