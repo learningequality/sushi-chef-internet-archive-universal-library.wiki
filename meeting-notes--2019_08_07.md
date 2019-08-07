@@ -1,6 +1,20 @@
 
 # Notes
 
+
+
+----
+
+## Important info
+
+  * High level architecture
+  * Structure (flat)
+  * Number of items (70k)
+  * File sizes
+  * Studio vs Kolibri
+  * Metadata (author, description, title, license, keywords...)
+  * File format(s)
+
 IA:
 
 * files are in items
@@ -15,19 +29,6 @@ formats:
     * available at varying scales
 3. OCR'd text converted to e.g. epub, fallible. quality will vary from book to book
 
-
-
-----
-
-## Important info
-
-  * High level architecture
-  * Structure (flat)
-  * Number of items (70k)
-  * File sizes
-  * Studio vs Kolibri
-  * Metadata (author, description, title, license, keywords...)
-  * File format(s)
 
 
 ---
