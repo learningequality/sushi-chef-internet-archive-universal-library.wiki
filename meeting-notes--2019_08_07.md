@@ -53,7 +53,7 @@ Option 1:
     * within pipeline, enforce size constraints
     * make sure we don't move stuff around on a scale that doesn't work
     * parameterize script to enforce size limits, sort by e.g. popularity, search query, etc.
-  * download selected files
+  * download selected files [sushi chef]
   * use sushi chef to associate files with content resources in the channel
   * upload file to _studio_
 
@@ -73,9 +73,14 @@ where does the IA API live?
 * intermediary offline API living on sushi chef server
 
 
+----
 
+next steps
 
+* [DEVON] stub out what's needed by sushi chef data structures
+* [MITRA] look at what options above are most appropriate to generate/retrieve those structures
 
+----
 
-
+Idea: lazy-load files as-needed
 
